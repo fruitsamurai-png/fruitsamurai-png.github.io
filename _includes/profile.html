@@ -1,0 +1,22 @@
+{% comment %}Profile data for search engines.{% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Keith Chng",
+    "url": "{{ site.url }}/",
+    "description": {{ site.description | jsonify }},
+    "jobTitle": ["Product manager", "Analyst"],
+    "address": { "@type": "PostalAddress", "addressCountry": "SG" },
+    "worksFor": { "@type": "Organization", "name": "RATH" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Singapore Institute of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "DigiPen Institute of Technology Singapore" }
+    ],
+    "knowsAbout": {{ site.data.skills | map: "what" | join: ", " | split: ", " | jsonify }},
+    "sameAs": ["https://www.linkedin.com/in/keith-chng/", "https://github.com/fruitsamurai-png"]
+  }
+}
+</script>
