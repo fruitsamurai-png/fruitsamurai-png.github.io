@@ -1,0 +1,5 @@
+<h3>{{ include.of.name | escape }}</h3>
+<p class="what">{{ include.of.what }}</p>
+<dl class="spec">{% for row in include.of.spec %}<div><dt>{{ row.name }}</dt><dd>{{ row.value }}</dd></div>{% endfor %}</dl>
+<ul>{% for point in include.of.points %}<li>{{ point }}</li>{% endfor %}</ul>
+<div class="more">{% for link in include.of.links %}<a href="{{ link.url }}">{{ link.name }}</a>{% endfor %}</div>

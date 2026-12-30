@@ -1,0 +1,4 @@
+<section class="row fact">
+  <h3>{{ include.fact.name }}</h3>
+  <dl>{% for item in include.fact.items %}<div><dt>{{ item.name }}</dt><dd>{{ item.what }}</dd></div>{% endfor %}</dl>
+</section>

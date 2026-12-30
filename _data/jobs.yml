@@ -1,0 +1,35 @@
+- org: RATH
+  role: Product manager and developer
+  when: July 2024 to present
+  points:
+    - Run planning, standups and progress tracking for a team of four
+    - Shipped two Steam games and launched Food Fitter on Facebook
+    - Hire interns end to end, from job post to mentoring
+    - Manage outsourced audio and development, including scope and payment
+    - Set up our localisation pipeline and the sheets that track tasks and store pages
+- org: ABeam Consulting
+  role: SAP system analyst, contract
+  when: October 2024 to December 2025
+  points:
+    - "Project Optimus: joined the requirements workshops and built the employee benefits part of a Singapore university's new HR system, on SAP Business Technology Platform. The project won an SAP Southeast Asia award in 2026"
+    - Gathered requirements from clients and set up SAP SuccessFactors to match
+    - Built front-end applications in SAP UI5 and JavaScript
+    - Built backend services with SAP CAP, using Postman to work with APIs
+- org: Singapore Polytechnic
+  role: Design and media management trainee
+  when: January 2026 to July 2026
+  points:
+    - Advised students on building Unity and Unreal Engine projects
+    - Supported projects for teaching and virtual production
+- org: Community events
+  role: Co-organiser
+  when: October to December 2026
+  points:
+    - "GameJam+ Singapore: helped set the rules and policies, and emceed the event"
+    - "Virtual Playtest Party 2: contacted creators across Asia-Pacific and tracked every invitation"
+- org: Education
+  role: BSc in Computer Science, Interactive Media and Game Development
+  when: September 2020 to April 2024
+  points:
+    - Joint degree from Singapore Institute of Technology and DigiPen Singapore
+    - Graduated with honours

@@ -1,0 +1,12 @@
+- name: Product
+  what: Agile, Scrum, JIRA, budgeting, pricing, hiring, vendor management
+- name: Analysis
+  what: Requirements gathering, Excel pivot tables and lookups, SQL basics
+- name: Business systems
+  what: SAP SuccessFactors, SAP UI5, SAP BTP, SAP CAP, Postman
+- name: Design and code
+  what: "Figma, Unity, C#, Python, JavaScript, TypeScript, React"
+- name: Automation
+  what: Claude Code, MCP, Google Apps Script
+- name: Languages
+  what: English (fluent), Mandarin (conversational)

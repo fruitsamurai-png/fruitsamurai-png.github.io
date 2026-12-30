@@ -1,0 +1,56 @@
+---
+layout: default
+---
+<canvas aria-hidden="true"></canvas>
+<header class="top">
+  <a class="logo away" href="#top">Keith Chng</a>
+  <svg class="links-up" aria-hidden="true">{% for item in site.data.navigation %}<g><path/><path pathLength="1"/></g>{% endfor %}</svg>
+  <nav class="nav" aria-label="Sections">{% for item in site.data.navigation %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}</nav>
+</header>
+
+<section class="hero">
+  <h1><b>Keith</b><i></i><br><em>Chng</em><i></i></h1>
+  <p class="role">Product manager + analyst, Singapore</p>
+  <p class="say">I run production for small teams and turn client requirements into actual products.</p>
+  <div class="acts"><a class="key" href="#work">See my work</a><button type="button" class="key pause"></button></div>
+</section>
+
+<section class="part" id="work">
+  <h2>Professional work</h2>
+  <p class="lead">Games and client systems I helped deliver, from planning to launch.</p>
+  {% for fact in site.data.facts limit:2 %}{% include fact.html fact=fact %}{% endfor %}
+  {% for game in site.data.games %}
+  <article class="row game">
+    <img class="shot" src="{{ game.img }}" alt="{{ game.alt | escape }}">
+    <div>{% include details.html of=game %}</div>
+  </article>
+  {% endfor %}
+  {% for fact in site.data.facts offset:2 %}{% include fact.html fact=fact %}{% endfor %}
+</section>
+
+<section class="part" id="career">
+  <h2>Career</h2>
+  <p class="lead">I turn what clients, players and teams need into work that ships. I still know my way around the code.</p>
+  {% for job in site.data.jobs %}
+  <article class="row job">
+    <div><h3>{{ job.org }}</h3><p class="when">{{ job.when }}</p></div>
+    <div><strong>{{ job.role }}</strong><ul>{% for point in job.points %}<li>{{ point }}</li>{% endfor %}</ul></div>
+  </article>
+  {% endfor %}
+  <section class="row skills">
+    <div><h3>Skills</h3><dl>{% for skill in site.data.skills %}<div><dt>{{ skill.name }}</dt><dd>{{ skill.what }}</dd></div>{% endfor %}</dl></div>
+  </section>
+</section>
+
+<section class="part" id="student">
+  <h2>Student work</h2>
+  <p class="lead">Team projects from my Computer Science degree, where I started leading teams.</p>
+  <div class="cards">{% for project in site.data.projects %}<article>{% include details.html of=project %}</article>{% endfor %}</div>
+</section>
+
+<section class="last" id="hi">
+  <h2>Say hi<i></i></h2>
+  <p class="ask">I'm looking for product manager and analyst roles.</p>
+  <button type="button" class="key ask-mail">Show my email</button>
+  <div class="links"><a href="https://www.linkedin.com/in/keith-chng/">LinkedIn</a><a href="https://github.com/fruitsamurai-png">GitHub</a></div>
+</section>

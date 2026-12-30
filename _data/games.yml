@@ -1,0 +1,77 @@
+- name: Tails & Talons
+  what: Match elements and runes, then chain them into poker-style spell combos.
+  img: "/assets/images/tails.jpg"
+  alt: Tails & Talons key art
+  spec:
+    - name: Role
+      value: Production, design, code and marketing
+    - name: Type
+      value: Roguelite deckbuilder
+    - name: Platform
+      value: Steam
+    - name: Release
+      value: 8 January 2027
+  points:
+    - Added analytics
+    - Selected for Unity's booth at G-STAR 2026 in Busan
+  links:
+    - name: See it on Steam
+      url: "https://store.steampowered.com/app/3667460"
+- name: Food Fitter
+  what: A casual puzzle game with 120 levels.
+  img: "/assets/images/food.jpg"
+  alt: Food Fitter icon, a burger made of puzzle pieces
+  spec:
+    - name: Role
+      value: Programmer
+    - name: Type
+      value: Puzzle game
+    - name: Platform
+      value: Facebook Instant Games
+    - name: Release
+      value: December 2026
+  points:
+    - Programmed the whole game and built in analytics to track retention
+    - About 8,400 players in December
+    - Reworked onboarding, difficulty and ad placement to improve retention
+  links:
+    - name: Play it on Facebook
+      url: "https://fb.gg/play/1037816212714655"
+- name: Playing God
+  what: Our first paid game. Dunte the duck runs, jumps and dashes through the nine circles of hell.
+  img: "/assets/images/god.jpg"
+  alt: Playing God key art
+  spec:
+    - name: Role
+      value: Product manager and programmer
+    - name: Type
+      value: Precision platformer
+    - name: Platform
+      value: Steam
+    - name: Release
+      value: November 2024
+  points:
+    - Promoted through an early supporter programme, sold in person at Campus Game Fest 2024
+  links:
+    - name: See it on Steam
+      url: "https://store.steampowered.com/app/3165320"
+- name: Beast Brawl
+  what: Our first Steam release, free to play. Build a team of primal beasts and keep evolving it.
+  img: "/assets/images/beast.jpg"
+  alt: Beast Brawl key art
+  spec:
+    - name: Role
+      value: Product manager
+    - name: Type
+      value: Auto-battler
+    - name: Platform
+      value: Steam and itch.io
+    - name: Release
+      value: September 2024
+  points:
+    - Team of four
+  links:
+    - name: See it on Steam
+      url: "https://store.steampowered.com/app/3201630"
+    - name: Play it on itch.io
+      url: "https://rathsoft.itch.io/beastbrawl"

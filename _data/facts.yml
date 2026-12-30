@@ -1,0 +1,22 @@
+- name: How I run production
+  items:
+    - name: A steady rhythm
+      what: Daily standups, weekly meetings and progress tracking for a team of four, including two interns.
+    - name: Easy to join halfway
+      what: I wrote workflow guidelines so anyone joining midway could catch up quickly.
+    - name: Art that stays on time
+      what: I set up art reviews so nobody spent too long on one model.
+- name: Client work
+  items:
+    - name: Business systems
+      what: As a contract SAP system analyst, I turned client requirements into working software.
+    - name: Client project
+      what: I ran an external project from requirements and contract negotiation to regular check-ins.
+- name: Getting games to players
+  items:
+    - name: Creator outreach
+      what: I built and tracked a pipeline of 140+ creators. About 18% of TikTok curators and 10% of streamers replied.
+    - name: Pricing and budget
+      what: I price all our games, own the marketing budget and ran paid campaigns on TikTok, Instagram and Reddit.
+    - name: Releases
+      what: "I manage Steam end to end: store pages, builds, demos and patch notes."

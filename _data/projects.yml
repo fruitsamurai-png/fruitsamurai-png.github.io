@@ -1,0 +1,41 @@
+- name: Negative
+  what: A 2D stealth thriller on a custom engine.
+  spec:
+    - name: Role
+      value: Product manager
+    - name: Team
+      value: 7 people
+  points:
+    - Led the team with Agile planning and task assignment
+    - Contributed to the technical design document
+    - Built the Lua scripting and 2D physics engines
+  links:
+    - name: Watch gameplay
+      url: "https://drive.google.com/file/d/1h7WXKnhvvsO12JFnTvQFQrzzGMasYjsU/view"
+- name: Iconoclasm
+  what: A 3D action game on our own C++ engine. Ubisoft Singapore invited us to show it at their studio.
+  spec:
+    - name: Role
+      value: Technical lead
+    - name: Team
+      value: 10 people
+  points:
+    - Tracked engine progress and assigned programming tasks
+    - Worked with designers on the tools they needed
+  links:
+    - name: Watch gameplay
+      url: "https://www.youtube.com/watch?v=BCFzNFtZF_E"
+- name: Canvars
+  what: A web app where people can show their portfolios.
+  spec:
+    - name: Role
+      value: Developer
+    - name: Team
+      value: 5 people
+  points:
+    - Designed and prototyped it in Figma
+    - Built the single-page app in React
+    - Set up the cloud database
+  links:
+    - name: Watch the demo
+      url: "https://drive.google.com/file/d/17m33tTTkeloADoC5JXzAInqLU6GHsUZw/view"
