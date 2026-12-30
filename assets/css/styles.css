@@ -27,12 +27,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #2f6bff;outline-offset:3p
 /* The wires stay on screen, above the backgrounds and below the content. */
 canvas{position:sticky;top:0;z-index:1;display:block;width:100%;height:100vh;margin-bottom:-100vh;pointer-events:none}
 
-/* Dark panels: the opening, a band that starts each section, and Say hi. */
+/* Dark panels that open and close the page. */
 .hero,.last{display:grid;align-content:center;justify-items:start;box-sizing:border-box;min-height:calc(100vh - 65px);padding-block:48px}
-.hero,.last,.band{position:relative;overflow:hidden;background:repeating-linear-gradient(#0000 0 2px,#0000002e 2px 4px),radial-gradient(90% 100% at 72% 32%,#6d7f8f,#2b343c 48%,#0a0d10);color:#fff}
-.hero>*,.part>*,.band>*,.last>*{position:relative;z-index:2}
+.hero,.last{position:relative;overflow:hidden;background:repeating-linear-gradient(#0000 0 2px,#0000002e 2px 4px),radial-gradient(90% 100% at 72% 32%,#6d7f8f,#2b343c 48%,#0a0d10);color:#fff}
+.hero>*,.part>*,.last>*{position:relative;z-index:2}
 h1{font-size:clamp(80px,19vh,136px);line-height:.9;letter-spacing:-.045em}
-h1 b,h1 em,.last h2,.band h2{padding-bottom:.1em;background:linear-gradient(#fff 45%,#dbe2e8 90%);-webkit-background-clip:text;background-clip:text;color:#0000;filter:drop-shadow(0 3px 2px #000a)}
+h1 b,h1 em,.last h2{padding-bottom:.1em;background:linear-gradient(#fff 45%,#dbe2e8 90%);-webkit-background-clip:text;background-clip:text;color:#0000;filter:drop-shadow(0 3px 2px #000a)}
 h1 b,h1 em{margin-right:-.08em;padding-right:.08em}
 h1 em{background-image:linear-gradient(#eeff3d 30%,#d9ee00 90%);font-style:normal}
 h1 i,h2 i{display:inline-block}
@@ -44,18 +44,18 @@ h1 i,h2 i{display:inline-block}
 .key:active{box-shadow:inset 0 2px 6px #5f6a00}
 .pause,.pause:hover{width:48px;padding:0;border-color:#39424a;background:linear-gradient(#fff,#d5dce2 48%,#aab5bf 50%,#dfe5ea);box-shadow:inset 0 1px #fff,0 2px 5px #0007;font-size:13px}
 
-/* Sections: a dark band with the heading, then a light page. */
+/* Sections: a slim silver band with the heading, then a light page. */
 section[id]{scroll-margin-top:64px}
-.band{padding-block:180px 72px}
-.part{padding-block:40px 120px}
-/* Brushed strip where the dark panels meet the page. The wires pass under it. */
-.band::before,.band::after,.last::before{content:"";position:absolute;z-index:2;top:0;left:0;right:0;height:12px;background:linear-gradient(#5d6872 0 1px,#fff 1px 2px,#e9eef1 3px,#b3bec7 50%,#94a1ac 54%,#d3dbe1 10px,#4f5a64 11px);box-shadow:0 3px 8px #0005}
-.band::after{top:auto;bottom:0}
-h2{font-size:60px;line-height:1.05}
-h2::before{content:"";display:block;width:55px;height:10px;margin-bottom:24px;border-radius:2px;background:linear-gradient(#fbffc4,#e6fa00 48%,#c3d500 50%,#e6fa00);box-shadow:0 0 0 1px var(--ink)}
-.lead{max-width:640px;margin-top:16px;color:#cbd2d8;font-size:20px;line-height:1.5}
+.band{position:relative;z-index:2;padding-block:36px 32px;border-block:1px solid #7f8a94;background:linear-gradient(#ccd4db,#e4e9ed);box-shadow:inset 0 1px #fff,0 3px 9px #0002}
+.part{padding-block:24px 210px}
+/* Brushed strip where the page meets the last panel. The wires pass under it. */
+.last::before{content:"";position:absolute;z-index:2;top:0;left:0;right:0;height:12px;background:linear-gradient(#5d6872 0 1px,#fff 1px 2px,#e9eef1 3px,#b3bec7 50%,#94a1ac 54%,#d3dbe1 10px,#4f5a64 11px);box-shadow:0 3px 8px #0005}
+h2{font-size:48px;line-height:1.05}
+h2::before{content:"";display:block;width:55px;height:10px;margin-bottom:18px;border-radius:2px;background:linear-gradient(#fbffc4,#e6fa00 48%,#c3d500 50%,#e6fa00);box-shadow:0 0 0 1px var(--ink)}
+.lead{max-width:640px;margin-top:10px;font-size:20px;line-height:1.5}
 .row{display:grid;gap:24px 48px;padding:40px 0}
 .row,.cards article{border-top:1px solid #9aa5af;box-shadow:inset 0 1px #fff}
+.row:first-child{border-top:0;box-shadow:none}
 .game{grid-template-columns:480px 1fr}
 .shot{display:block;box-sizing:border-box;width:100%;height:auto;padding:6px;border:1px solid #717d88;border-radius:4px;background:linear-gradient(135deg,#fff,#b4bfc8 45%,#e9eef1 60%,#98a4ae);box-shadow:0 3px 9px #0004;object-fit:cover}
 h3{font-size:22px;line-height:1.25}
@@ -99,9 +99,9 @@ li::marker{color:var(--soft)}
 h1{font-size:80px}
 .role{margin-top:26px;font-size:20px}
 .say{font-size:17px}
-.band{padding-block:110px 48px}
-.part{padding-block:16px 80px}
-h2{font-size:40px}
+.band{padding-block:28px 24px}
+.part{padding-block:8px 110px}
+h2{font-size:36px}
 .lead{font-size:18px}
 .game,.fact,.job,.cards{grid-template-columns:1fr}
 .row{padding:32px 0}

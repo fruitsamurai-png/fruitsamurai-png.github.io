@@ -43,7 +43,7 @@ function cable(right, left, from, to, stops, R) {
   let x = right, y = from;
   stops.forEach((stop) => {
     const side = x === right ? -1 : 1, end = x === right ? left : right;
-    const flat = right - left - 2 * R * (1 - Math.cos(bend)), tall = 2 * R * Math.sin(bend) + flat * Math.tan(tilt), top = stop + 12;
+    const flat = right - left - 2 * R * (1 - Math.cos(bend)), tall = 2 * R * Math.sin(bend) + flat * Math.tan(tilt), top = stop - tall - 10;
     down(x, y, top);
     for (let i = 0; i <= 16; i++) add(x + side * R * (1 - Math.cos(bend * i / 16)), top + R * Math.sin(bend * i / 16), bend * i / 16, side);
     const a = pts[pts.length - 1];
@@ -56,14 +56,14 @@ function cable(right, left, from, to, stops, R) {
   return pts;
 }
 // Wires leave the name, gather into the cable, swap sides between sections and fan out again into "Say hi".
-// They shine and cross on the dark panels and run under the light pages as pale ridges that never move.
+// They shine on the dark panels and run under the light pages as pale ridges that never move.
 function draw() {
   const c = pen.canvas, view = c.getBoundingClientRect(), W = c.clientWidth, H = c.clientHeight;
   const q = Math.min(devicePixelRatio, 2), w = Math.round(W * q), h = Math.round(H * q);
   if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
   const lift = document.body.getBoundingClientRect().top - view.top;
   const box = (e) => { const b = e.getBoundingClientRect(); return { x: b.left - view.left, y: b.bottom - view.top - lift, top: b.top - view.top - lift }; };
-  const dark = [...document.querySelectorAll('.hero, .band, .last')].map(box), hero = dark[0], stops = sections.map((e) => box(e).top);
+  const dark = [...document.querySelectorAll('.hero, .last')].map(box), hero = dark[0], stops = sections.map((e) => box(e).top);
   const ends = [...document.querySelectorAll('h1 i, h2 i')].map((e) => ({ ...box(e), em: parseFloat(getComputedStyle(e).fontSize) }));
   const tall = hero.y - hero.top, last = stops[3], small = W < 900, margin = Math.max(24, (W - 1120) / 2);
   const gap = Math.min(margin / 7.5, 12), mid = Math.min(margin / 2, 90), right = W - mid, start = hero.y - tall * 0.12;
