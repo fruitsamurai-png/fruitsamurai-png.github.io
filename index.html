@@ -19,12 +19,12 @@ layout: default
   <header class="band"><h2>Professional work</h2><p class="lead">Games and client systems I helped deliver, from planning to launch.</p></header>
   <div class="part">
   {% for fact in site.data.facts limit:2 %}{% include fact.html fact=fact %}{% endfor %}
-  {% for game in site.data.games %}
+  {% for game in site.data.games %}{% if game.brief %}{% include brief.html of=game %}{% else %}
   <article class="row game">
     <img class="shot" src="{{ game.img }}" alt="{{ game.alt | escape }}">
     <div>{% include details.html of=game %}</div>
   </article>
-  {% endfor %}
+  {% endif %}{% endfor %}
   {% for fact in site.data.facts offset:2 %}{% include fact.html fact=fact %}{% endfor %}
   </div>
 </section>
@@ -47,7 +47,7 @@ layout: default
 <section id="student">
   <header class="band"><h2>Student work</h2><p class="lead">Team projects from my Computer Science degree, where I started leading teams.</p></header>
   <div class="part">
-  <div class="cards">{% for project in site.data.projects %}<article>{% include details.html of=project %}</article>{% endfor %}</div>
+  {% for project in site.data.projects %}{% include brief.html of=project %}{% endfor %}
   </div>
 </section>
 

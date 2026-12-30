@@ -56,20 +56,9 @@
     - name: See it on Steam
       url: "https://store.steampowered.com/app/3165320"
 - name: Beast Brawl
-  what: Our first Steam release, free to play. Build a team of primal beasts and keep evolving it.
-  img: "/assets/images/beast.jpg"
-  alt: Beast Brawl key art
-  spec:
-    - name: Role
-      value: Product manager
-    - name: Type
-      value: Auto-battler
-    - name: Platform
-      value: Steam and itch.io
-    - name: Release
-      value: September 2024
-  points:
-    - Team of four
+  brief: true
+  role: Product manager, team of 4
+  what: Our first Steam release, a free auto-battler from September 2024. Build a team of primal beasts and keep evolving it.
   links:
     - name: See it on Steam
       url: "https://store.steampowered.com/app/3201630"

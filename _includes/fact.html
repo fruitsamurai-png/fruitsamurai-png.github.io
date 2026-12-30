@@ -1,4 +1,4 @@
 <section class="row fact">
-  <h3>{{ include.fact.name }}</h3>
+  <div><h3>{{ include.fact.name }}</h3>{% if include.fact.why %}<p class="when">{{ include.fact.why }}</p>{% endif %}</div>
   <dl>{% for item in include.fact.items %}<div><dt>{{ item.name }}</dt><dd>{{ item.what }}</dd></div>{% endfor %}</dl>
 </section>

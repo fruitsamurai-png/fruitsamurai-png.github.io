@@ -1,11 +1,12 @@
 - name: How I run production
+  why: "We're a new company, so I look for bottlenecks in how we work and set up a fix for each one."
   items:
-    - name: A steady rhythm
-      what: Daily standups, weekly meetings and progress tracking for a team of four, including two interns.
-    - name: Easy to join halfway
-      what: I wrote workflow guidelines so anyone joining midway could catch up quickly.
-    - name: Art that stays on time
-      what: I set up art reviews so nobody spent too long on one model.
+    - name: Spotting what is stuck
+      what: I run daily standups and weekly meetings and track progress for a team of four, including two interns, so bottlenecks show up early.
+    - name: Joining halfway
+      what: People join in the middle of a project, so I wrote workflow guidelines that help them catch up easily.
+    - name: Art taking too long
+      what: A single model can use up too much time, so I set up art reviews that stop people spending too long on one.
 - name: Client work
   items:
     - name: Business systems
