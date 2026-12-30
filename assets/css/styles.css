@@ -9,20 +9,20 @@ a:focus-visible,button:focus-visible{outline:3px solid #2f6bff;outline-offset:3p
 .top,.part,.hero,.last,.band{padding-inline:max(24px,50% - 560px)}
 
 /* Navbar. A wire from the name plugs into each tab. The current section's wire lights up. */
-.top{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;height:64px;background:linear-gradient(#fff,#dde3e8 49%,#c5cdd5 50%,#e3e8ec);border-bottom:1px solid #7f8a94;box-shadow:inset 0 1px #fff,0 3px 9px #0004}
-.logo{color:var(--ink);font:900 19px/24px 'Arial Black',Arial,sans-serif;letter-spacing:-.03em;text-decoration:none;transition:opacity .3s,visibility .3s}
+.top{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;height:64px;background:linear-gradient(#56626d,#333d46 49%,#1b2228 50%,#2b343c);border-bottom:1px solid #0a0d10;box-shadow:inset 0 1px #8b98a4,0 3px 9px #0006}
+.logo{color:#fff;font:900 19px/24px 'Arial Black',Arial,sans-serif;letter-spacing:-.03em;text-decoration:none;transition:opacity .3s,visibility .3s}
 .away{opacity:0;visibility:hidden}
-.links-up{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#8995a0;pointer-events:none;filter:drop-shadow(0 1px #fff);transition:opacity .3s}
+.links-up{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#84919d;pointer-events:none;transition:opacity .3s}
 .away~.links-up{opacity:0}
-.links-up path+path{stroke:#bccd00;stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .5s}
+.links-up path+path{stroke:var(--pop);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .5s}
 .links-up .on path+path{stroke-dashoffset:0}
 .nav{display:flex;margin:-14px -14px 0 0}
-.nav a{position:relative;padding:9px 14px 10px;border-left:1px solid #a3adb6;box-shadow:inset 1px 0 #fff;color:#46515b;font-size:14px;line-height:1.2;text-decoration:none;text-shadow:0 1px #fff}
+.nav a{position:relative;padding:9px 14px 10px;border-left:1px solid #11161a;box-shadow:inset 1px 0 #5c6975;color:#c3ccd4;font-size:14px;line-height:1.2;text-decoration:none;text-shadow:0 1px #000}
 .nav a:first-child{border:0;box-shadow:none}
-.nav a:hover{background:linear-gradient(#fff,#eef2f5 49%,#dbe2e8 50%,#fff)}
-.nav a::after{content:"";position:absolute;left:50%;bottom:2px;width:12px;height:4px;margin-left:-7px;border:1px solid #66727d;border-radius:1px;background:linear-gradient(#fff,#a9b5bf)}
-.nav .on{color:var(--ink)}
-.nav .on::after{border-color:#6f7b00;background:#dff200}
+.nav a:hover{background:linear-gradient(#73818e,#4a5762 49%,#303a43 50%,#465059)}
+.nav a::after{content:"";position:absolute;left:50%;bottom:2px;width:12px;height:4px;margin-left:-7px;border:1px solid #0a0d10;border-radius:1px;background:linear-gradient(#fff,#a9b5bf)}
+.nav .on{color:#fff}
+.nav .on::after{background:var(--pop)}
 
 /* The wires stay on screen, above the backgrounds and below the content. */
 canvas{position:sticky;top:0;z-index:1;display:block;width:100%;height:100vh;margin-bottom:-100vh;pointer-events:none}
@@ -99,6 +99,7 @@ li::marker{color:var(--soft)}
 h1{font-size:80px}
 .role{margin-top:26px;font-size:20px}
 .say{font-size:17px}
+section[id]{scroll-margin-top:54px}
 .band{padding-block:28px 24px}
 .part{padding-block:8px 110px}
 h2{font-size:36px}
