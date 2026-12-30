@@ -15,9 +15,9 @@ layout: default
   <div class="acts"><a class="key" href="#work">See my work</a><button type="button" class="key pause"></button></div>
 </section>
 
-<section class="part" id="work">
-  <h2>Professional work</h2>
-  <p class="lead">Games and client systems I helped deliver, from planning to launch.</p>
+<section id="work">
+  <header class="band"><h2>Professional work</h2><p class="lead">Games and client systems I helped deliver, from planning to launch.</p></header>
+  <div class="part">
   {% for fact in site.data.facts limit:2 %}{% include fact.html fact=fact %}{% endfor %}
   {% for game in site.data.games %}
   <article class="row game">
@@ -26,11 +26,12 @@ layout: default
   </article>
   {% endfor %}
   {% for fact in site.data.facts offset:2 %}{% include fact.html fact=fact %}{% endfor %}
+  </div>
 </section>
 
-<section class="part" id="career">
-  <h2>Career</h2>
-  <p class="lead">I turn what clients, players and teams need into work that ships. I still know my way around the code.</p>
+<section id="career">
+  <header class="band"><h2>Career</h2><p class="lead">I turn what clients, players and teams need into work that ships. I still know my way around the code.</p></header>
+  <div class="part">
   {% for job in site.data.jobs %}
   <article class="row job">
     <div><h3>{{ job.org }}</h3><p class="when">{{ job.when }}</p></div>
@@ -40,12 +41,14 @@ layout: default
   <section class="row skills">
     <div><h3>Skills</h3><dl>{% for skill in site.data.skills %}<div><dt>{{ skill.name }}</dt><dd>{{ skill.what }}</dd></div>{% endfor %}</dl></div>
   </section>
+  </div>
 </section>
 
-<section class="part" id="student">
-  <h2>Student work</h2>
-  <p class="lead">Team projects from my Computer Science degree, where I started leading teams.</p>
+<section id="student">
+  <header class="band"><h2>Student work</h2><p class="lead">Team projects from my Computer Science degree, where I started leading teams.</p></header>
+  <div class="part">
   <div class="cards">{% for project in site.data.projects %}<article>{% include details.html of=project %}</article>{% endfor %}</div>
+  </div>
 </section>
 
 <section class="last" id="hi">
