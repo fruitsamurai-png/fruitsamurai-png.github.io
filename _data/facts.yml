@@ -1,5 +1,5 @@
 - name: How I run production
-  why: "We're a new company, so I look for bottlenecks in how we work and set up a fix for each one."
+  why: "RATH is a new company, so I look for bottlenecks in how we work and set up a fix for each one."
   items:
     - name: Spotting what is stuck
       what: I run daily standups and weekly meetings and track progress for a team of four, including two interns, so bottlenecks show up early.
