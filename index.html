@@ -5,14 +5,14 @@ layout: default
 <header class="top">
   <a class="logo away" href="#top">Keith Chng</a>
   <svg class="links-up" aria-hidden="true">{% for item in site.data.navigation %}<g><path/><path pathLength="1"/></g>{% endfor %}</svg>
-  <nav class="nav" aria-label="Sections">{% for item in site.data.navigation %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}</nav>
+  <nav class="nav" aria-label="Sections">{% for item in site.data.navigation %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}<button type="button" class="key steel resume">Resume</button></nav>
 </header>
 
 <section class="hero">
   <h1><b>Keith</b><i></i><br><em>Chng</em><i></i></h1>
   <p class="role">Product manager + analyst, Singapore</p>
   <p class="say">I run production for small teams and turn client requirements into actual products.</p>
-  <div class="acts"><a class="key" href="#work">See my work</a><button type="button" class="key pause"></button></div>
+  <div class="acts"><a class="key" href="#work">See my work</a><button type="button" class="key steel pause"></button></div>
 </section>
 
 <section id="work">
@@ -54,6 +54,6 @@ layout: default
 <section class="last" id="hi">
   <h2>Say hi<i></i></h2>
   <p class="ask">I'm looking for product manager and analyst roles.</p>
-  <button type="button" class="key ask-mail">Show my email</button>
+  <div class="contact"><button type="button" class="key ask-mail">Show my email</button><button type="button" class="key steel resume">Download my resume</button></div>
   <div class="links"><a href="https://www.linkedin.com/in/keith-chng/">LinkedIn</a><a href="https://github.com/fruitsamurai-png">GitHub</a></div>
 </section>

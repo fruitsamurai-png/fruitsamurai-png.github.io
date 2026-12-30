@@ -42,7 +42,8 @@ h1 i,h2 i{display:inline-block}
 .key{display:inline-block;padding:14px 24px 15px;border:1px solid #6f7b00;border-radius:5px;background:var(--gloss);box-shadow:inset 0 1px #fff,inset 0 0 0 1px #ffffff70,0 2px 5px #0007;color:var(--ink);font-size:16px;font-weight:700;line-height:1.2;text-decoration:none;text-shadow:0 1px #ffffffb0;cursor:pointer}
 .key:hover{background:linear-gradient(#fff,#f6ff8e 48%,#dcee10 50%,#f3ff5c)}
 .key:active{box-shadow:inset 0 2px 6px #5f6a00}
-.pause,.pause:hover{width:48px;padding:0;border-color:#39424a;background:linear-gradient(#fff,#d5dce2 48%,#aab5bf 50%,#dfe5ea);box-shadow:inset 0 1px #fff,0 2px 5px #0007;font-size:13px}
+.steel,.steel:hover{border-color:#39424a;background:linear-gradient(#fff,#d5dce2 48%,#aab5bf 50%,#dfe5ea);box-shadow:inset 0 1px #fff,0 2px 5px #0007}
+.pause{width:48px;padding:0;font-size:13px}
 
 /* Sections: a slim silver band with the heading, then a light page. */
 section[id]{scroll-margin-top:64px}
@@ -84,7 +85,8 @@ li::marker{color:var(--soft)}
 .last h2{font-size:clamp(64px,13vh,96px)}
 .last h2::before{box-shadow:none}
 .ask{max-width:560px;margin-top:20px;color:#cbd2d8;font-size:20px;line-height:1.5}
-.ask-mail,.mail{margin-top:min(56px,6vh)}
+.nav .resume{align-self:center;margin:0 14px;padding:7px 12px 8px;font-size:14px}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin-top:min(56px,6vh)}
 .mail{color:#fff;font-size:clamp(20px,4.6vw,48px);font-weight:700;line-height:1.2;letter-spacing:-.02em;text-decoration:underline 3px var(--pop);text-underline-offset:10px}
 .mail:hover{color:var(--pop)}
 .links{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:min(64px,7vh)}
@@ -93,7 +95,7 @@ li::marker{color:var(--soft)}
 
 @media(max-width:900px){
 .top{height:54px;padding-inline:8px}
-.logo,.links-up{display:none}
+.logo,.links-up,.nav .resume{display:none}
 .nav{flex:1;margin:0;justify-content:space-between}
 .nav a{padding:9px 10px 10px}
 h1{font-size:80px}

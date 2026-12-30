@@ -1,4 +1,4 @@
-// Draws the wires, keeps the navbar on the current section and shows the email on click.
+// Draws the wires, keeps the navbar on the current section and shows the email or resume on click.
 const pen = document.querySelector('canvas').getContext('2d');
 const tabs = [...document.querySelectorAll('.nav a')], sections = [...document.querySelectorAll('section[id]')];
 const logo = document.querySelector('.logo'), pause = document.querySelector('.pause'), ask = document.querySelector('.ask-mail');
@@ -179,3 +179,12 @@ ask.onclick = () => {
   ask.replaceWith(link);
   link.focus();
 };
+
+// The resume is stored as scrambled text and becomes a PDF on click, so there is no PDF for bots to find.
+async function getResume() {
+  const text = await (await fetch('/assets/resume.txt')).text(), link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([Uint8Array.from(atob(text), (c) => c.charCodeAt(0))], { type: 'application/pdf' }));
+  link.download = 'Keith_Chng_Resume.pdf';
+  link.click();
+}
+document.querySelectorAll('.resume').forEach((button) => { button.onclick = getResume; });
